@@ -20,6 +20,7 @@ Ask before adding any other dependency. This is one page, so it doesn't need a r
 - Make the smallest change that solves the problem. Don't reformat or refactor nearby code in the same commit.
 - Use the platform first: `Intl` for dates and numbers, native form controls, CSS before JavaScript.
 - Don't build for a need that doesn't exist yet. Extract a component or hook when it's reused, or when it makes the parent easier to read.
+- Give each file one responsibility. New functionality goes in a new file, not in an existing one that's about something else.
 - Delete unused code instead of commenting it out.
 
 ## React
@@ -76,6 +77,7 @@ Ask before adding any other dependency. This is one page, so it doesn't need a r
 - Use full words for names. Booleans start with `is` or `has`. Handlers are `handleX`, and the props that receive them are `onX`.
 - Name numbers that carry meaning.
 - Comment the reason or the domain rule, not what the line does.
+- In JSX text, write apostrophes and quotes as `&rsquo;`, `&ldquo;` and `&rdquo;`, as in `I&rsquo;m`. In JavaScript strings, where those don't work, use `\u2019`, `\u201c` and `\u201d`. Visitors see proper curly marks, and the code has no lookalike characters. ESLint enforces it for JSX text, and for curly marks typed directly in strings.
 
 ## Accessibility
 

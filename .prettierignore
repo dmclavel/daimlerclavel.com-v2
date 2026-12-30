@@ -1,0 +1,9 @@
+context/
+reference/
+dist/
+test-results/
+playwright-report/
+pnpm-lock.yaml
+
+# Prose is formatted by hand
+*.md
