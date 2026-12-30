@@ -1,0 +1,8 @@
+# Private handoff notes, kept local
+/context/
+
+# Netlify CLI
+.netlify/
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+# Plain HTML, no build step. Only public/ is served, so docs at the repo root stay off the site.
+[build]
+  publish = "public"
