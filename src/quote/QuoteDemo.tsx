@@ -25,9 +25,9 @@ export function QuoteDemo() {
         />
       )}
       <p className="mt-3.5 max-w-[46em] text-small/normal">
-        Simulated prices. Change the language and the numbers, date and reading
-        direction follow. Screen readers hear a price when you pause, not on
-        every tick.
+        These prices are made up. Pick another language and the numbers, date
+        and reading direction change too. Screen readers only announce the price
+        when you pause, since hearing every tick would be too much.
       </p>
     </section>
   );

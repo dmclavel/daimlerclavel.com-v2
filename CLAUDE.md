@@ -1,6 +1,6 @@
 # daimlerclavel.com
 
-Daim's personal site: one page, being built with React and Tailwind CSS. The plain HTML version in `reference/index.html` is the reference for its design, content and behavior until the React version replaces it.
+Daim's personal site: one page, being built with React and Tailwind CSS. The plain HTML version in `reference/index.html` is the reference for its design and behavior until the React version goes live. Its wording is out of date.
 
 ## Read first
 

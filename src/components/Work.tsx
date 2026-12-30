@@ -4,21 +4,21 @@ const JOBS = [
     href: 'https://weareadaptive.com/',
     when: 'Senior UI developer, since November 2023',
     description:
-      'Trading applications built on reactive programming, with TypeScript, RxJS, Vite and Cypress.',
+      'I build the UI for trading applications with TypeScript, RxJS, Vite and Cypress.',
   },
   {
     name: 'Samsung Vista',
     href: 'https://www.youtube.com/watch?v=63CW27yukck',
     when: 'Front-end engineer at Samsung R&D Institute, 2021 to 2023',
     description:
-      'Components for a platform that helps network teams spot anomalies and trace what caused them.',
+      'I built components for a platform that helps network teams spot anomalies and find out what caused them.',
   },
   {
     name: 'InteReact',
     href: 'https://intereact-online.netlify.app/',
     when: 'Undergraduate thesis, 2019 to 2020',
     description:
-      'An online classroom for language learners in English and Italian, with live lessons, translated chat and localized dates and numbers.',
+      'An online classroom for language learners, in English and Italian. It has live lessons, chat and a calendar in one app, so users don\u2019t have to switch between apps. I was already working at the time, so I built most of it on weekends.',
   },
 ];
 
