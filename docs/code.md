@@ -20,10 +20,7 @@ Ask before adding any other dependency. This is one page, so it doesn't need a r
 - Make the smallest change that solves the problem. Don't reformat or refactor nearby code in the same commit.
 - Use the platform first: `Intl` for dates and numbers, native form controls, CSS before JavaScript.
 - Don't build for a need that doesn't exist yet. Extract a component or hook when it's reused, or when it makes the parent easier to read.
-- Give each file one responsibility. It exports one function, hook or component and is named after it. New functionality goes in a new file, even when it's closely related.
-  - A small helper can stay in the file if nothing else uses it. A constant or type can stay with the function it belongs to.
-  - A component shows things. Put timers and other shared behavior in a hook, and calculations in a plain function.
-  - ESLint enforces one exported function per file and a limit of 150 lines. It can't judge whether a file does one thing, so check that yourself.
+- Give each file one responsibility. New functionality goes in a new file, not in an existing one that's about something else.
 - Delete unused code instead of commenting it out.
 
 ## React

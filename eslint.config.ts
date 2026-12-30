@@ -4,12 +4,6 @@ import reactHooks from 'eslint-plugin-react-hooks';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import tseslint from 'typescript-eslint';
 
-const EXPORTED_FUNCTION = `:matches(${[
-  'ExportDefaultDeclaration',
-  "ExportNamedDeclaration[declaration.type='FunctionDeclaration']",
-  "ExportNamedDeclaration[declaration.declarations.0.init.type='ArrowFunctionExpression']",
-].join(', ')})`;
-
 export default defineConfig(
   globalIgnores([
     'dist',
@@ -42,17 +36,9 @@ export default defineConfig(
         { 'ts-expect-error': true, 'ts-ignore': true, 'ts-nocheck': true },
       ],
       '@typescript-eslint/consistent-type-imports': 'error',
-      // One responsibility per file, and the apostrophe rule, in docs/code.md.
-      'max-lines': [
-        'error',
-        { max: 150, skipBlankLines: true, skipComments: true },
-      ],
+      // The apostrophe and quote rule in docs/code.md.
       'no-restricted-syntax': [
         'error',
-        {
-          selector: `${EXPORTED_FUNCTION} ~ ${EXPORTED_FUNCTION}`,
-          message: 'Export one function per file. Move this one to its own.',
-        },
         {
           selector: 'JSXText[raw=/[\'"\\u2018\\u2019\\u201c\\u201d]/]',
           message: 'Use &rsquo;, &ldquo; or &rdquo; in JSX text.',
