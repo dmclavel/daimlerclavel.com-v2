@@ -4,20 +4,22 @@ My personal site: one page, built with React, TypeScript and Tailwind CSS.
 
 ## Run it
 
-You need Node.js 26. The version is in `.node-version`, so `fnm use` picks it up.
+You need Node.js 26 and pnpm 12. The Node version is in `.node-version`, so `fnm use` picks it up. To get pnpm, run `npm install -g pnpm@12` once.
+
+This project only works with pnpm. `npm install` and `npm run` stop with an error.
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 ## Commands
 
-- `npm run build`: builds the site into `dist/`, with the page already rendered to HTML
-- `npm run preview`: serves the built site
-- `npm test`: unit and component tests
-- `npm run test:e2e`: browser tests against the built site. Run `npm run build` first, and `npx playwright install chromium` once.
-- `npm run typecheck`, `npm run lint`, `npm run format`
+- `pnpm build`: builds the site into `dist/`, with the page already rendered to HTML
+- `pnpm preview`: serves the built site
+- `pnpm test`: unit and component tests
+- `pnpm test:e2e`: browser tests against the built site. Run `pnpm build` first, and `pnpm exec playwright install chromium` once.
+- `pnpm typecheck`, `pnpm lint`, `pnpm format`
 
 ## Where things are
 

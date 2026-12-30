@@ -1,4 +1,4 @@
 # Only dist/ is served, so docs at the repo root stay off the site.
 [build]
-  command = "npm run build"
+  command = "pnpm build"
   publish = "dist"

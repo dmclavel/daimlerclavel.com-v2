@@ -11,8 +11,9 @@ Both are drafts that Daim is still correcting. If one conflicts with what Daim s
 
 ## Commands
 
+- Use pnpm for everything, never `npm`, `npx` or `yarn`. Run tools with `pnpm exec`. Commit `pnpm-lock.yaml` and no other lockfile.
 - The commands are in [README.md](README.md). Before you say a change is done, run `typecheck`, `lint`, `format:check`, `test`, `build` and `test:e2e`, in that order for the last two.
-- On Windows, run `npm test` from a path that starts with `C:`, not `c:`. Vitest fails with "failed to find the current suite" otherwise.
+- On Windows, run `pnpm test` from a path that starts with `C:`, not `c:`. Vitest fails with "failed to find the current suite" otherwise.
 - TypeScript stays on 6 and ESLint on 9 until `typescript-eslint` and `eslint-plugin-jsx-a11y` support newer versions.
 
 ## Rules

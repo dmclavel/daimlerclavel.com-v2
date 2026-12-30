@@ -3,7 +3,7 @@ reference/
 dist/
 test-results/
 playwright-report/
-package-lock.json
+pnpm-lock.yaml
 
 # Prose is formatted by hand
 *.md
