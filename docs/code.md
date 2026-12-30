@@ -76,6 +76,7 @@ Ask before adding any other dependency. This is one page, so it doesn't need a r
 - Use full words for names. Booleans start with `is` or `has`. Handlers are `handleX`, and the props that receive them are `onX`.
 - Name numbers that carry meaning.
 - Comment the reason or the domain rule, not what the line does.
+- In JSX text, write apostrophes and quotes as `&rsquo;`, `&ldquo;` and `&rdquo;`, as in `I&rsquo;m`. In JavaScript strings, where those don't work, use `\u2019`, `\u201c` and `\u201d`. Visitors see proper curly marks, and the code has no lookalike characters. ESLint enforces it for JSX text, and for curly marks typed directly in strings.
 
 ## Accessibility
 
