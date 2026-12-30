@@ -1,6 +1,6 @@
 # daimlerclavel.com
 
-Daim's personal site: one page, being built with React and Tailwind CSS. The plain HTML version in `public/index.html` is the reference for its design, content and behavior until the React version replaces it.
+Daim's personal site: one page, being built with React and Tailwind CSS. The plain HTML version in `reference/index.html` is the reference for its design, content and behavior until the React version replaces it.
 
 ## Read first
 
@@ -9,12 +9,18 @@ Daim's personal site: one page, being built with React and Tailwind CSS. The pla
 
 Both are drafts that Daim is still correcting. If one conflicts with what Daim says, follow Daim and update the file.
 
+## Commands
+
+- The commands are in [README.md](README.md). Before you say a change is done, run `typecheck`, `lint`, `format:check`, `test`, `build` and `test:e2e`, in that order for the last two.
+- On Windows, run `npm test` from a path that starts with `C:`, not `c:`. Vitest fails with "failed to find the current suite" otherwise.
+- TypeScript stays on 6 and ESLint on 9 until `typescript-eslint` and `eslint-plugin-jsx-a11y` support newer versions.
+
 ## Rules
 
 - This repo is public. Keep private notes, client details and anything about Adaptive's internal work out of it.
 - `context/` is private and ignored by Git. Don't commit it or quote it in tracked files.
 - Ask before you push, deploy, or change Netlify or DNS settings.
-- Keep documents out of `public/`, because everything in it goes on the web.
+- Netlify serves `dist/`. Everything in `public/` is copied there, so keep documents out of it.
 - The current site copy is a draft. Don't treat it as approved or as a sample of Daim's voice.
 
 ## Design decisions to keep

@@ -6,3 +6,9 @@
 
 .DS_Store
 Thumbs.db
+
+# Dependencies and generated files
+node_modules/
+dist/
+test-results/
+playwright-report/

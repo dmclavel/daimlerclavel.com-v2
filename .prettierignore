@@ -1,0 +1,9 @@
+context/
+reference/
+dist/
+test-results/
+playwright-report/
+package-lock.json
+
+# Prose is formatted by hand
+*.md
