@@ -2,3 +2,11 @@
 [build]
   command = "pnpm build"
   publish = "dist"
+
+# Netlify keeps its own address working next to the custom domain, so send visitors to the real one.
+# `force` is needed because Netlify serves a matching file before it looks at redirects.
+[[redirects]]
+  from = "https://dmclavel.netlify.app/*"
+  to = "https://daimlerclavel.com/:splat"
+  status = 301
+  force = true
